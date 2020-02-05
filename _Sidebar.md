@@ -1,5 +1,5 @@
 1. [The basics](https://github.com/carlosmateo89/Ema/wiki/1.-The-library#the-basics)
-   * [States](https://github.com/carlosmateo89/Ema/wiki/1.-The-library#ema-states)
+   * [States](https://github.com/carlosmateo89/Ema/documentation/README.md#ema-states)
    * [Navigation](https://github.com/carlosmateo89/Ema/wiki/1.-The-library#ema-navigation)
    * [Use Cases](https://github.com/carlosmateo89/Ema/wiki/1.-The-library#ema-use-cases) 
    * [View Model](https://github.com/carlosmateo89/Ema/wiki/1.-The-library#ema-view_model) 
