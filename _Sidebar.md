@@ -24,7 +24,7 @@
    * [Use styles](https://github.com/carlosmateo89/Ema/wiki/blob/master/documentation/README.md#use-styles)
    * [Create dimension only when needed](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#create-dimens-only-when-needed)
    * [Repositories inside Use Cases](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#repositories-must-be-only-accessed-inside-an-usecase)
-4. [Tools]
+4. [Tools](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools)
    * [Dialog Provider](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_dialog_providers)
    * [Concurrency Manager](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_concurrency_manager)
    * [Recycler Adapter](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_recycler_adapter)
