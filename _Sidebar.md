@@ -24,5 +24,24 @@
    * [Use styles](https://github.com/carlosmateo89/Ema/wiki/blob/master/documentation/README.md#use-styles)
    * [Create dimension only when needed](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#create-dimens-only-when-needed)
    * [Repositories inside Use Cases](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#repositories-must-be-only-accessed-inside-an-usecase)
+4. [Tools]
+   * [Dialog Provider](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_dialog_providers)
+   * [Concurrency Manager](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_concurrency_manager)
+   * [Recycler Adapter](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_recycler_adapter)
+   * [EditText](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_edittext)
+5. [Extensions](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_extensions)
+   * [View Extensions](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_extensions_view)
+   * [Display Extensions](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_extensions_display)
+   * [Resource Extensions](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_extensions_resources)
+   * [Date Extensions](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_extensions_date)
+   * [Number Extensions](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_extensions_number)
+   * [String Extensions](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_extensions_string)
+6. [Constants](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_constants)
+   * [Date Constants](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_constants_date)
+   * [Number Constants](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_constants_number)
+   * [String Constants](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-tools_constants_string)
+7. [Template](https://github.com/carlosmateo89/Ema/blob/master/documentation/README.md#ema-extra_template)
+
+
 
 
